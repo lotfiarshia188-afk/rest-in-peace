@@ -1,0 +1,6 @@
+{
+  "name": "رو ایر هستیم! — TRC STUDIO × RIPBROADCAST",
+  "description": "بازی اکشن پلتفرمر دوبعدی اختصاصی TRC STUDIO × RIPBROADCAST با شخصیت عمو امیر، ۶ منطقه متفاوت، حالت زنده رو ایر، باس‌فایت و ایستراگ مخفی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

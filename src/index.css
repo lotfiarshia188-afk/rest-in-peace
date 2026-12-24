@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #f4f1ea;
+  --ink-muted: #b6b9c8;
+  --surface-0: #0a0c14;
+  --surface-1: rgba(13, 17, 29, 0.92);
+  --surface-2: rgba(20, 26, 42, 0.94);
+  --border-subtle: rgba(244, 241, 234, 0.14);
+  --accent-onair: #e53935;
+  --accent-amber: #f2a93b;
+  --accent-signal: #38bdf8;
+  --font-display: 'Lalezar', 'Vazirmatn', system-ui, sans-serif;
+  --font-body: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--surface-0);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom sleek range slider for audio/graphics settings */
+input[type='range'].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(244, 241, 234, 0.18);
+  outline: none;
+}
+input[type='range'].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--accent-amber);
+  border: 2px solid #0a0c14;
+  cursor: pointer;
+}
+input[type='range'].studio-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--accent-amber);
+  border: 2px solid #0a0c14;
+  cursor: pointer;
+}
